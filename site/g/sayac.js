@@ -18,6 +18,7 @@
     if (!a) return;
     if (a.protocol === 'tel:') say('telefon');
     if (a.protocol === 'mailto:') say('eposta');
+    if (a.hostname === 'wa.me') say('whatsapp');
   });
   addEventListener('play', function (e) { if (e.target.tagName === 'VIDEO' && !e.target.dataset.sayildi) { e.target.dataset.sayildi = '1'; say(e.target.dataset.olay || 'video'); } }, true);
   addEventListener('submit', function () { say('form'); }, true);
